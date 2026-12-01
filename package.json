@@ -46,7 +46,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "20.3.42",
-    "@angular/cli": "20.3.42",
+    "@angular/cli": "22.3.0",
     "@angular/compiler-cli": "20.3.34",
     "@angular/google-maps": "^20.2.2",
     "@angular/localize": "20.3.34",
@@ -64,6 +64,6 @@
     "karma-jasmine-html-reporter": "^1.7.0",
     "playwright": "^1.55.1",
     "typescript": "~5.8.0",
-    "typescript-eslint": "^8.14.0"
+    "typescript-eslint": "^8.74.0"
   }
 }
